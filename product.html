@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Order Now</title>
+ 
+
+  <style>
+    body { font-family: Arial; padding:20px;background-color: rgb(212, 245, 234); }
+    input { width:100%; padding:10px; margin:10px 0;background: rgb(175, 209, 167); }
+    button { padding:12px; width:100%; background:green; color:rgb(243, 235, 235); border:none; }
+    header { background-color: rgb(153, 158, 158); text-align: center;font-size: 40px; }
+
+  </style>
+</head>
+
+<marquee behavior="" direction="">
+<header> ✔️ আমাদের পণ্যে আস্থা রাখুন
+✔️ ১০০% কোয়ালিটি গ্যারান্টি
+✔️ সমস্যা হলে রিটার্ন সুবিধা
+</header> </marquee>
+<body>
+
+<form action="order.php" method="POST">
+
+ 
+  <section>
+<!-- Order Form -->
+<section class="order-form">
+<img src="img/genji2.jpg" width="300">
+
+<h3>Explorer Tech Jacket</h3>
+<p>$108</p>
+<label > size all</label>
+<select id="division" onchange="loadDistricts()">
+<option value="XS = Extra Small">XS = Extra Small</option>
+  <option value="S = Small"> Small</option>
+  <option value="Medium">Medium</option>
+  <option value="Large">Large</option>
+  <option value="Extra Large">Extra Large</option>
+  <option value="Double Extra Large">Double Extra Large</option>
+
+  <section>
+    
+  
+
+
+
+</div>
+</section>
+
+
+<div class="container">
+  <h2>ঠিকানা নির্বাচন করুন</h2>
+
+  <form>
+     <form method="POST" action="tuhinjr422@gmail.com" enctype="multipart/form-data">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="text" name="bi" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+    <!-- Division -->
+    <label>বিভাগ:</label>
+    <select id="division" onchange="loadDistricts()">
+      
+  <option value="ঢাকা">ঢাকা</option>
+  <option value="চট্টগ্রাম">চট্টগ্রাম</option>
+  <option value="রাজশাহী">রাজশাহী</option>
+  <option value="খুলনা">খুলনা</option>
+  <option value="বরিশাল">বরিশাল</option>
+  <option value="সিলেট">সিলেট</option>
+  <option value="রংপুর">রংপুর</option>
+  <option value="ময়মনসিংহ">ময়মনসিংহ</option>
+    </select>
+
+    <!-- District -->
+    <label>জেলা:</label>
+    <select id="district" onchange="loadUpazila()">
+      <option value="">নির্বাচন করুন</option>
+      <option value="ঢাকা">ঢাকা</option>
+<option value="গাজীপুর">গাজীপুর</option>
+<option value="নারায়ণগঞ্জ">নারায়ণগঞ্জ</option>
+<option value="নরসিংদী">নরসিংদী</option>
+<option value="মুন্সীগঞ্জ">মুন্সীগঞ্জ</option>
+<option value="মানিকগঞ্জ">মানিকগঞ্জ</option>
+<option value="টাঙ্গাইল">টাঙ্গাইল</option>
+<option value="কিশোরগঞ্জ">কিশোরগঞ্জ</option>
+<option value="ফরিদপুর">ফরিদপুর</option>
+<option value="মাদারীপুর">মাদারীপুর</option>
+<option value="শরীয়তপুর">শরীয়তপুর</option>
+<option value="গোপালগঞ্জ">গোপালগঞ্জ</option>
+<option value="রাজবাড়ী">রাজবাড়ী</option>
+
+<!-- চট্টগ্রাম বিভাগ -->
+<option value="চট্টগ্রাম">চট্টগ্রাম</option>
+<option value="কক্সবাজার">কক্সবাজার</option>
+<option value="কুমিল্লা">কুমিল্লা</option>
+<option value="ব্রাহ্মণবাড়িয়া">ব্রাহ্মণবাড়িয়া</option>
+<option value="চাঁদপুর">চাঁদপুর</option>
+<option value="নোয়াখালী">নোয়াখালী</option>
+<option value="ফেনী">ফেনী</option>
+<option value="লক্ষ্মীপুর">লক্ষ্মীপুর</option>
+<option value="খাগড়াছড়ি">খাগড়াছড়ি</option>
+<option value="রাঙ্গামাটি">রাঙ্গামাটি</option>
+<option value="বান্দরবান">বান্দরবান</option>
+
+<!-- রাজশাহী বিভাগ -->
+<option value="রাজশাহী">রাজশাহী</option>
+<option value="নাটোর">নাটোর</option>
+<option value="নওগাঁ">নওগাঁ</option>
+<option value="চাঁপাইনবাবগঞ্জ">চাঁপাইনবাবগঞ্জ</option>
+<option value="পাবনা">পাবনা</option>
+<option value="বগুড়া">বগুড়া</option>
+<option value="জয়পুরহাট">জয়পুরহাট</option>
+<option value="সিরাজগঞ্জ">সিরাজগঞ্জ</option>
+
+<!-- খুলনা বিভাগ -->
+<option value="খুলনা">খুলনা</option>
+<option value="বাগেরহাট">বাগেরহাট</option>
+<option value="সাতক্ষীরা">সাতক্ষীরা</option>
+<option value="যশোর">যশোর</option>
+<option value="নড়াইল">নড়াইল</option>
+<option value="মাগুরা">মাগুরা</option>
+<option value="ঝিনাইদহ">ঝিনাইদহ</option>
+<option value="কুষ্টিয়া">কুষ্টিয়া</option>
+<option value="মেহেরপুর">মেহেরপুর</option>
+<option value="চুয়াডাঙ্গা">চুয়াডাঙ্গা</option>
+
+<!-- বরিশাল বিভাগ -->
+<option value="বরিশাল">বরিশাল</option>
+<option value="পটুয়াখালী">পটুয়াখালী</option>
+<option value="ভোলা">ভোলা</option>
+<option value="পিরোজপুর">পিরোজপুর</option>
+<option value="ঝালকাঠি">ঝালকাঠি</option>
+<option value="বরগুনা">বরগুনা</option>
+
+<!-- সিলেট বিভাগ -->
+<option value="সিলেট">সিলেট</option>
+<option value="মৌলভীবাজার">মৌলভীবাজার</option>
+<option value="হবিগঞ্জ">হবিগঞ্জ</option>
+<option value="সুনামগঞ্জ">সুনামগঞ্জ</option>
+
+<!-- রংপুর বিভাগ -->
+<option value="রংপুর">রংপুর</option>
+<option value="দিনাজপুর">দিনাজপুর</option>
+<option value="ঠাকুরগাঁও">ঠাকুরগাঁও</option>
+<option value="পঞ্চগড়">পঞ্চগড়</option>
+<option value="লালমনিরহাট">লালমনিরহাট</option>
+<option value="কুড়িগ্রাম">কুড়িগ্রাম</option>
+<option value="গাইবান্ধা">গাইবান্ধা</option>
+<option value="নীলফামারী">নীলফামারী</option>
+
+<!-- ময়মনসিংহ বিভাগ -->
+<option value="ময়মনসিংহ">ময়মনসিংহ</option>
+<option value="জামালপুর">জামালপুর</option>
+<option value="নেত্রকোনা">নেত্রকোনা</option>
+<option value="শেরপুর">শেরপুর</option>
+    </select>
+
+    <!-- Upazila -->
+    <label>উপজেলা:</label>
+    <select id="upazila">
+      <option value="">ধামরাই</option>
+       <option value="">দোহার উপজেলা/</option>
+        <option value="">কেরাণীগঞ্জ উপজেলা করুন</option>
+         <option value=""> সাভার উপজেলা</option>
+          <option value=""> ঢাকা </option>
+           <option value="faridpur_alfadanga">আলফাডাঙ্গা উপজেলা</option>
+<option value="faridpur_bhanga">ভাঙ্গা উপজেলা</option>
+<option value="faridpur_boalmari">বোয়ালমারী উপজেলা</option>
+<option value="faridpur_charbhadrasan">চরভদ্রাসন উপজেলা</option>
+<option value="faridpur_sadar">ফরিদপুর সদর উপজেলা</option>
+<option value="faridpur_madhukhali">মধুখালী উপজেলা</option>
+<option value="faridpur_nagarkanda">নগরকান্দা উপজেলা</option>
+<option value="faridpur_sadarpur">সদরপুর উপজেলা</option>
+<option value="faridpur_saltha">সালথা উপজেলা</option>
+option value="">জেলা: গাজীপুর জেলা</option>
+<option value="gazipur_sadar">গাজীপুর সদর উপজেলা</option>
+<option value="gazipur_kaliakoir">কালিয়াকৈর উপজেলা</option>
+<option value="gazipur_kaliganj">কালীগঞ্জ উপজেলা</option>
+<option value="gazipur_kapasia">কাপাসিয়া উপজেলা</option>
+<option value="gazipur_shreepur">শ্রীপুর উপজেলা</optionoption>
+                    <<option value="gopalganj_sadar">গোপালগঞ্জ সদর উপজেলা</option>
+<option value="gopalganj_kashiani">কাশিয়ানী উপজেলা</option>
+<option value="gopalganj_kotalipara">কোটালীপাড়া উপজেলা</option>
+<option value="gopalganj_muksudpur">মুকসুদপুর উপজেলা</option>
+<option value="gopalganj_tungipara">টুঙ্গিপাড়া উপজেলা</option>
+                  <option value="">জেলা: কিশোরগঞ্জ জেলা</option>
+<option value="kishoreganj_ostagram">অষ্টগ্রাম উপজেলা</option>
+<option value="kishoreganj_bajitpur">বাজিতপুর উপজেলা</option>
+<option value="kishoreganj_bhairab">ভৈরব উপজেলা</option>
+<option value="kishoreganj_hossainpur">হোসেনপুর উপজেলা</option>
+<option value="kishoreganj_itna">ইটনা উপজেলা</option>
+<option value="kishoreganj_karimganj">করিমগঞ্জ উপজেলা</option>
+<option value="kishoreganj_katiadi">কটিয়াদী উপজেলা</option>
+<option value="kishoreganj_sadar">কিশোরগঞ্জ সদর উপজেলা</option>
+<option value="kishoreganj_kuliarchar">কুলিয়ারচর উপজেলা</option>
+<option value="kishoreganj_mithamoin">মিঠামইন উপজেলা</option>
+<option value="kishoreganj_nikli">নিকলী উপজেলা</option>
+<option value="kishoreganj_pakundia">পাকুন্দিয়া উপজেলা</option>
+<option value="kishoreganj_tarail">তাড়াইল উপজেলা</option>>
+               <option value="">জেলা: রাজবাড়ী জেলা</option>
+<option value="rajbari_baliakandi">বালিয়াকান্দি উপজেলা</option>
+<option value="rajbari_goalanda">গোয়ালন্দ উপজেলা</option>
+<option value="rajbari_kalukhali">কালুখালী উপজেলা</option>
+<option value="rajbari_pangsha">পাংশা উপজেলা</option>
+<option value="rajbari_sadar">রাজবাড়ী সদর উপজেলা</option>
+           <option value="">জেলা: মানিকগঞ্জ জেলা</option>
+<option value="manikganj_daulatpur">দৌলতপুর উপজেলা</option>
+<option value="manikganj_ghior">ঘিওর উপজেলা</option>
+<option value="manikganj_harirampur">হরিরামপুর উপজেলা</option>
+<option value="manikganj_sadar">মানিকগঞ্জ সদর উপজেলা</option>
+<option value="manikganj_saturia">সাটুরিয়া উপজেলা</option>
+<option value="manikganj_shibaloy">শিবালয় উপজেলা</option>
+<option value="manikganj_singair">সিংগাইর উপজেলা</option>
+<option value="">নির্বাচন করুন</option>
+      <option value="">জেলা: নারায়ণগঞ্জ জেলা</option>
+<option value="narayanganj_araijazar">আড়াইহাজার উপজেলা</option>
+<option value="narayanganj_sonargaon">সোনারগাঁ উপজেলা</option>
+<option value="narayanganj_sadar">নারায়ণগঞ্জ সদর উপজেলা</option>
+<option value="narayanganj_rupganj">রূপগঞ্জ উপজেলা</option>
+<option value="narayanganj_bandar">বন্দর উপজেলা</option>ion>
+                 <option value="">জেলা: নরসিংদী জেলা</option>
+<option value="narsingdi_belabo">বেলাবো উপজেলা</option>
+<option value="narsingdi_monohardi">মনোহরদী উপজেলা</option>
+<option value="narsingdi_sadar">নরসিংদী সদর উপজেলা</option>
+<option value="narsingdi_palash">পলাশ উপজেলা</option>
+<option value="narsingdi_raipura">রায়পুরা উপজেলা</option>
+<option value="narsingdi_shibpur">শিবপুর উপজেলা</option>
+            <option value="">জেলা: মাদারীপুর জেলা</option>
+<option value="madaripur_kalkini">কালকিনি উপজেলা</option>
+<option value="madaripur_sadar">মাদারীপুর সদর উপজেলা</option>
+<option value="madaripur_rajoir">রাজৈর উপজেলা</option>
+<option value="madaripur_shibchar">শিবচর উপজেলা</option>
+<option value="madaripur_dasar">ডাসার উপজেলা</option>>
+              option value="">জেলা: শরীয়তপুর জেলা</option>
+<option value="shariatpur_bhedarganj">ভেদরগঞ্জ উপজেলা</option>
+<option value="shariatpur_damudya">ডামুড্যা উপজেলা</option>
+<option value="shariatpur_gosairhat">গোসাইরহাট উপজেলা</option>
+<option value="shariatpur_naria">নড়িয়া উপজেলা</option>
+<option value="shariatpur_sadar">শরীয়তপুর সদর উপজেলা</option>
+<option value="shariatpur_jajira">জাজিরা উপজেলা</option>
+                <option value="">জেলা: টাঙ্গাইল জেলা</option>
+<option value="tangail_basail">বাসাইল উপজেলা</option>
+<option value="tangail_bhuapur">ভূঞাপুর উপজেলা</option>
+<option value="tangail_delduar">দেলদুয়ার উপজেলা</option>
+<option value="tangail_dhanbari">ধনবাড়ী উপজেলা</option>
+<option value="tangail_ghatail">ঘাটাইল উপজেলা</option>
+<option value="tangail_gopalpur">গোপালপুর উপজেলা</option>
+<option value="tangail_kalihati">কালিহাতী উপজেলা</option>
+<option value="tangail_madhupur">মধুপুর উপজেলা</option>
+<option value="tangail_mirzapur">মির্জাপুর উপজেলা</option>
+<option value="tangail_nagarpur">নাগরপুর উপজেলা</option>
+<option value="tangail_sakhipur">সখিপুর উপজেলা</option>
+<option value="tangail_sadar">টাঙ্গাইল সদর উপজেলা</option>
+          <option value="">জেলা: বাগেরহাট জেলা</option>
+<option value="bagerhat_chitalmari">চিতলমারী উপজেলা</option>
+<option value="bagerhat_fakirhat">ফকিরহাট উপজেলা</option>
+<option value="bagerhat_kachua">কচুয়া উপজেলা</option>
+<option value="bagerhat_mollahat">মোল্লাহাট উপজেলা</option>
+<option value="bagerhat_mongla">মোংলা উপজেলা</option>
+<option value="bagerhat_morelganj">মোরেলগঞ্জ উপজেলা</option>
+<option value="bagerhat_rampal">রামপাল উপজেলা</option>
+<option value="bagerhat_sharankhola">শরণখোলা উপজেলা</option>
+<option value="bagerhat_sadar">বাগেরহাট সদর উপজেলা</option>
+           option value="">জেলা: চুয়াডাঙ্গা জেলা</option>
+<option value="chuadanga_alamdanga">আলমডাঙ্গা উপজেলা</option>
+<option value="chuadanga_sadar">চুয়াডাঙ্গা সদর উপজেলা</option>
+<option value="chuadanga_damurhuda">দামুড়হুদা উপজেলা</option>
+<option value="chuadanga_jibannagar">জীবননগর উপজেলা</option>
+              <option value="">জেলা: যশোর জেলা</option>
+<option value="jessore_abhaynagar">অভয়নগর উপজেলা</option>
+<option value="jessore_bagherpara">বাঘারপাড়া উপজেলা</option>
+<option value="jessore_chougachha">চৌগাছা উপজেলা</option>
+<option value="jessore_jhikargacha">ঝিকরগাছা উপজেলা</option>
+<option value="jessore_keshabpur">কেশবপুর উপজেলা</option>
+<option value="jessore_sadar">যশোর সদর উপজেলা</option>
+<option value="jessore_monirampur">মণিরামপুর উপজেলা</option>
+<option value="jessore_sharsha">শার্শা উপজেলা</option>
+                  <option value="">জেলা: ঝিনাইদহ জেলা</option>
+<option value="jhenaidah_harinakundu">হরিণাকুন্ডু উপজেলা</option>
+<option value="jhenaidah_sadar">ঝিনাইদহ সদর উপজেলা</option>
+<option value="jhenaidah_kaliganj">কালীগঞ্জ উপজেলা</option>
+<option value="jhenaidah_kotchandpur">কোটচাঁদপুর উপজেলা</option>
+<option value="jhenaidah_mahespur">মহেশপুর উপজেলা</option>
+<option value="jhenaidah_shailkupa">শৈলকুপা উপজেলা</option>
+        <option value="">জেলা: খুলনা জেলা</option>
+<option value="khulna_batiaghata">বটিয়াঘাটা উপজেলা</option>
+<option value="khulna_dacope">দাকোপ উপজেলা</option>
+<option value="khulna_dumuria">ডুমুরিয়া উপজেলা</option>
+<option value="khulna_koyra">কয়রা উপজেলা</option>
+<option value="khulna_paikgacha">পাইকগাছা উপজেলা</option>
+<option value="khulna_phultala">ফুলতলা উপজেলা</option>
+<option value="khulna_rupsa">রূপসা উপজেলা</option>
+<option value="khulna_terokhada">তেরখাদা উপজেলা</option>
+<option value="khulna_dighalia">দিঘলিয়া উপজেলা</option>
+            <option value="">জেলা: কুষ্টিয়া জেলা</option>
+<option value="kushtia_bheramara">ভেড়ামারা উপজেলা</option>
+<option value="kushtia_doulatpur">দৌলতপুর উপজেলা</option>
+<option value="kushtia_khoksa">খোকসা উপজেলা</option>
+<option value="kushtia_kumarkhali">কুমারখালী উপজেলা</option>
+<option value="kushtia_sadar">কুষ্টিয়া সদর উপজেলা</option>
+<option value="kushtia_mirpur">মিরপুর উপজেলা</option>
+                 <option value="">জেলা: মাগুরা জেলা</option>
+<option value="magura_sadar">মাগুরা সদর উপজেলা</option>
+<option value="magura_mohammadpur">মহম্মদপুর উপজেলা</option>
+<option value="magura_shalikha">শালিখা উপজেলা</option>
+<option value="magura_shreepur">শ্রীপুর উপজেলা</option>
+        <option value="">জেলা: মেহেরপুর জেলা</option>
+<option value="meherpur_gangni">গাংনী উপজেলা</option>
+<option value="meherpur_mujibnagar">মুজিবনগর উপজেলা</option>
+<option value="meherpur_sadar">মেহেরপুর সদর উপজেলা</option>
+              <option value="">জেলা: নড়াইল জেলা</option>
+<option value="narail_kalia">কালিয়া উপজেলা</option>
+<option value="narail_lohagara">লোহাগড়া উপজেলা</option>
+<option value="narail_sadar">নড়াইল সদর উপজেলা</option>
+<option value="">নির্বাচন করুন</option>
+       <option value="">নির্বাচন করুন</option>
+        <option value="">নির্বাচন করুন</option>
+         <option value="">নির্বাচন করুন</option>
+          <option value="">নির্বাচন করুন</option>
+           <option value="">নির্বাচন করুন</option>
+            <option value="">নির্বাচন করুন</option>
+             <option value="">নির্বাচন করুন</option>
+              <option value="">নির্বাচন করুন</option>
+               <option value="">নির্বাচন করুন</option>
+                <option value="">নির্বাচন করুন</option>
+                 <option value="">নির্বাচন করুন</option>
+                  <option value="">নির্বাচন করুন</option>
+                   <option value="">নির্বাচন করুন</option>
+                    <option value="">নির্বাচন করুন</option> <option value="">নির্বাচন করুন</option>
+
+
+
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+</body>
+</html>
